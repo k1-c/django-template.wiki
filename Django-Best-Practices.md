@@ -4,7 +4,7 @@
 - 可能なら generic class based view を使用する。可能でなければ function based view よりも class based view を使用する。ビューを関数にするかクラスにするかは人によって意見が異なる
 - 秘匿性のある情報は環境変数に定義する
 - 本番環境、開発環境、ローカル環境によって設定ファイルを分ける
-- できるだけテストを書く
+- 全てのコードに対してテストを書く
     - [自動テストについてのまとめ](https://qiita.com/okoppe8/items/eb7c3be5b9f6be244549)
 
 ### セキュリティ
