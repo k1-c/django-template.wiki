@@ -1,5 +1,6 @@
 ### 基本
-- Pythonパッケージ管理は仮想環境を使用する
+- Pythonパッケージ管理は仮想環境を使用する（Dockerを使用しない場合）
+- 依存管理には[Poetry](https://python-poetry.org/)を使う
 - カスタムユーザーモデルを使用する。クラスは AbstractBaseUser を継承する
 - 可能なら generic class based view を使用する。可能でなければ function based view よりも class based view を使用する。ビューを関数にするかクラスにするかは人によって意見が異なる
 - 秘匿性のある情報は環境変数に定義する
